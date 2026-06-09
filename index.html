@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>Never Late For Coffee | Modern Precision Coffee Shop</title>
+    <meta name="description" content="Never Late For Coffee is a premium specialty coffee shop. Check our artisanal menu, order online, and use our intelligent meeting-time calculator to see if you have time to grab your brew before your next appointment!">
+    <meta name="keywords" content="coffee shop, specialty coffee, espresso, flat white, cold brew, local roastery, order online, time-saving coffee">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="main-header">
+        <nav class="nav-container">
+            <a href="#" class="nav-logo" id="header-logo">Never<span>Late.</span></a>
+            <ul class="nav-links" id="navigation-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#features">Our Philosophy</a></li>
+                <li><a href="#late-calculator">Time Calculator</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#" id="nav-order-btn" class="nav-btn">Order Online</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-tag">Welcome to Never Late for Coffee</span>
+                    <h1>Time is precious. So is your <span>brew.</span></h1>
+                    <p class="hero-desc">We combine artisanal roasting precision with advanced scheduling so you never have to compromise your schedule for high-end caffeine. Crafting premium, timed espresso in seconds.</p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary" id="btn-explore-menu">View Menu</a>
+                        <a href="#late-calculator" class="btn btn-secondary" id="btn-goto-calculator">Calculate Time</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <!-- Localized generated image -->
+                    <img src="hero.png" alt="Sleek and warm coffee shop interior with espresso machine" class="hero-image" id="hero-main-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Philosophy Section -->
+        <section class="features" id="features">
+            <div class="section-header">
+                <span class="section-tag">Why We Are Different</span>
+                <h2 class="section-title">Precision Timed Coffee</h2>
+                <p>We respect your timeline. Our coffee bar operates like clockwork to deliver masterfully extracted beverages without the standard wait.</p>
+            </div>
+            <div class="features-grid">
+                <article class="feature-card" id="feat-precision">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>Precision Brewing</h3>
+                    <p>Every espresso pull and pour-over is monitored electronically to guarantee consistency and meet our exact preparation timelines.</p>
+                </article>
+                <article class="feature-card" id="feat-quality">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Ethical Sourcing</h3>
+                    <p>We source directly from single-origin microlots. 100% Arabica beans roasted in-house in small batches twice a week.</p>
+                </article>
+                <article class="feature-card" id="feat-convenience">
+                    <div class="feature-icon">📱</div>
+                    <h3>Zero Line Wait</h3>
+                    <p>Order ahead on your commute. Our digital board matches your arrival time, making sure your beverage is ready the moment you walk in.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Are You Late? Time Calculator Section -->
+        <section class="late-widget-sec" id="late-calculator">
+            <div class="widget-container">
+                <div class="widget-header">
+                    <h2>Will You Be Late?</h2>
+                    <p>Have a meeting coming up? Tell us your next appointment and your preferred beverage. Our smart calculator tells you if you have time to grab a coffee before you walk in!</p>
+                </div>
+                <form class="widget-form" id="late-widget-form">
+                    <div class="form-group">
+                        <label for="coffee-select">Select Your Drink</label>
+                        <select id="coffee-select" name="coffee-select">
+                            <option value="nitro-cold">Nitro Cold Brew (Fastest - 20s)</option>
+                            <option value="pastry">Warm Croissant (Quick - 30s)</option>
+                            <option value="drip-coffee">House Drip Coffee (1 min)</option>
+                            <option value="espresso" selected>Double Espresso (1.5 mins)</option>
+                            <option value="flat-white">Flat White (3 mins)</option>
+                            <option value="pour-over">Craft Pour-Over (Slow - 4 mins)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="meeting-time">Next Meeting Time</label>
+                        <input type="time" id="meeting-time" name="meeting-time" required>
+                    </div>
+                    <button type="submit" class="widget-submit-btn" id="widget-calculate-btn">Calculate Time</button>
+                </form>
+
+                <!-- Results Output Card -->
+                <div class="widget-result" id="widget-result">
+                    <h3 class="verdict-title" id="verdict-title">☕ Result</h3>
+                    <p class="verdict-text" id="verdict-text"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu-sec" id="menu">
+            <div class="menu-container">
+                <div class="section-header">
+                    <span class="section-tag">Craft Menu</span>
+                    <h2 class="section-title">The Coffee & Provisions</h2>
+                    <p>Every beverage is prepared to order using our micro-lot single-origin beans and premium organic milks.</p>
+                </div>
+                
+                <!-- Category Filter Buttons -->
+                <div class="menu-filters">
+                    <button class="filter-btn active" data-filter="all" id="filter-all">Show All</button>
+                    <button class="filter-btn" data-filter="coffee" id="filter-coffee">Classic Coffee</button>
+                    <button class="filter-btn" data-filter="specialty" id="filter-specialty">Specialty Brews</button>
+                    <button class="filter-btn" data-filter="snacks" id="filter-snacks">Pastries</button>
+                </div>
+
+                <!-- Menu Cards Grid -->
+                <div class="menu-grid">
+                    
+                    <!-- Card 1 -->
+                    <article class="menu-card" data-category="coffee" id="menu-espresso">
+                        <div class="menu-card-image-box" style="background-image: linear-gradient(135deg, #18110b 0%, #3e2a1e 100%);">
+                            <span class="menu-card-price">$3.50</span>
+                        </div>
+                        <div class="menu-card-info">
+                            <h3>Double Espresso</h3>
+                            <p>Intense, sweet, and complex. Brewed with our signature roasted Brazilian single-origin beans.</p>
+                            <div class="menu-card-meta">
+                                <span class="brew-time">⏱️ Prep: 90 secs</span>
+                                <span>Warm Cup</span>
+                            </div>
+                            <button class="add-to-order-btn" data-id="espresso" data-name="Double Espresso" data-price="3.50" data-prep="90">Add to Order</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="menu-card" data-category="coffee" id="menu-flatwhite">
+                        <div class="menu-card-image-box" style="background-image: linear-gradient(135deg, #3e2a1e 0%, #8c6a53 100%);">
+                            <span class="menu-card-price">$4.50</span>
+                        </div>
+                        <div class="menu-card-info">
+                            <h3>Flat White</h3>
+                            <p>Double shot espresso topped with velvet microfoam. Rich, creamy, and velvety smooth texture.</p>
+                            <div class="menu-card-meta">
+                                <span class="brew-time">⏱️ Prep: 3 mins</span>
+                                <span>Organic Milk</span>
+                            </div>
+                            <button class="add-to-order-btn" data-id="flat-white" data-name="Flat White" data-price="4.50" data-prep="180">Add to Order</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="menu-card" data-category="specialty" id="menu-nitro">
+                        <div class="menu-card-image-box" style="background-image: linear-gradient(135deg, #0d0d0d 0%, #261d16 100%);">
+                            <span class="menu-card-price">$5.00</span>
+                        </div>
+                        <div class="menu-card-info">
+                            <h3>Nitro Cold Brew</h3>
+                            <p>Slow cold-brewed for 20 hours and infused with nitrogen gas, creating a creamy head and smooth body.</p>
+                            <div class="menu-card-meta">
+                                <span class="brew-time">⏱️ Prep: 20 secs</span>
+                                <span>Ice Cold</span>
+                            </div>
+                            <button class="add-to-order-btn" data-id="nitro-cold" data-name="Nitro Cold Brew" data-price="5.00" data-prep="20">Add to Order</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="menu-card" data-category="specialty" id="menu-pourover">
+                        <div class="menu-card-image-box" style="background-image: linear-gradient(135deg, #593e30 0%, #a48270 100%);">
+                            <span class="menu-card-price">$6.00</span>
+                        </div>
+                        <div class="menu-card-info">
+                            <h3>Craft Pour-Over</h3>
+                            <p>Expertly hand-poured single-origin Ethiopian Yirgacheffe. Complex, floral, and tea-like finish.</p>
+                            <div class="menu-card-meta">
+                                <span class="brew-time">⏱️ Prep: 4 mins</span>
+                                <span>Single Origin</span>
+                            </div>
+                            <button class="add-to-order-btn" data-id="pour-over" data-name="Craft Pour-Over" data-price="6.00" data-prep="240">Add to Order</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 5 -->
+                    <article class="menu-card" data-category="coffee" id="menu-drip">
+                        <div class="menu-card-image-box" style="background-image: linear-gradient(135deg, #23160e 0%, #5c3b25 100%);">
+                            <span class="menu-card-price">$3.00</span>
+                        </div>
+                        <div class="menu-card-info">
+                            <h3>House Drip Coffee</h3>
+                            <p>Our daily rotation of fresh house roast. Rich, clean-bodied, and highly aromatic.</p>
+                            <div class="menu-card-meta">
+                                <span class="brew-time">⏱️ Prep: 60 secs</span>
+                                <span>Daily Roast</span>
+                            </div>
+                            <button class="add-to-order-btn" data-id="drip-coffee" data-name="House Drip Coffee" data-price="3.00" data-prep="60">Add to Order</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 6 -->
+                    <article class="menu-card" data-category="snacks" id="menu-croissant">
+                        <div class="menu-card-image-box" style="background-image: linear-gradient(135deg, #e5b87b 0%, #bf9254 100%);">
+                            <span class="menu-card-price">$4.00</span>
+                        </div>
+                        <div class="menu-card-info">
+                            <h3>Butter Croissant</h3>
+                            <p>Traditional French croissant baked fresh daily, layered with rich Normandy butter. Served warm.</p>
+                            <div class="menu-card-meta">
+                                <span class="brew-time">⏱️ Prep: 30 secs</span>
+                                <span>Baked Fresh</span>
+                            </div>
+                            <button class="add-to-order-btn" data-id="pastry" data-name="Butter Croissant" data-price="4.00" data-prep="30">Add to Order</button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Area -->
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-col" id="foot-about">
+                <h3>NeverLate.</h3>
+                <p>We believe that you shouldn't have to choose between keeping your schedule and enjoying a masterfully crafted coffee. We optimize both.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+                    <a href="#" class="social-icon" aria-label="Facebook">FB</a>
+                    <a href="#" class="social-icon" aria-label="Twitter">TW</a>
+                </div>
+            </div>
+            <div class="footer-col" id="foot-links">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#features">Our Philosophy</a></li>
+                    <li><a href="#late-calculator">Time Calculator</a></li>
+                    <li><a href="#menu">Craft Menu</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" id="foot-hours">
+                <h3>Opening Hours</h3>
+                <ul class="footer-hours-list">
+                    <li><span>Mon - Fri</span><span>6:00 AM - 6:00 PM</span></li>
+                    <li><span>Saturday</span><span>7:00 AM - 5:00 PM</span></li>
+                    <li><span>Sunday</span><span>8:00 AM - 4:00 PM</span></li>
+                </ul>
+            </div>
+            <div class="footer-col" id="foot-newsletter">
+                <h3>Stay Scheduled</h3>
+                <p>Subscribe to get updates on new micro-lot roasts and special early-bird offers.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Your email address" aria-label="Email Input" required>
+                    <button type="submit" class="btn btn-primary" style="padding: 10px 20px;">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Never Late For Coffee. All rights reserved.</p>
+            <p>Designed with Precision &amp; Caffeine</p>
+        </div>
+    </footer>
+
+    <!-- Floating Cart Toggle Button -->
+    <button id="floating-cart-btn" class="floating-cart-btn" aria-label="Open Order Cart">
+        <span class="cart-icon">🛒</span>
+        <span id="cart-badge" class="cart-badge">0</span>
+    </button>
+
+    <!-- Side Cart Drawer Overlay -->
+    <div id="cart-overlay" class="cart-overlay"></div>
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Pick-up Order</h2>
+            <button id="close-cart-btn" class="close-cart-btn">&times;</button>
+        </div>
+        
+        <div class="cart-content">
+            <!-- Empty state -->
+            <div id="cart-empty-state" class="cart-empty-state">
+                <span class="empty-icon">☕</span>
+                <p>Your pick-up basket is empty.</p>
+                <p class="empty-sub">Add freshly timed beverages from our menu to begin!</p>
+                <button id="cart-start-btn" class="btn btn-primary">Browse Menu</button>
+            </div>
+
+            <!-- Cart items list -->
+            <div id="cart-filled-state" class="cart-filled-state" style="display: none;">
+                <div id="cart-items-list" class="cart-items-list">
+                    <!-- Dynamic Cart Items -->
+                </div>
+
+                <!-- Timing & Scheduling -->
+                <div class="cart-scheduling">
+                    <h3>⏱️ Pick-up Precision</h3>
+                    <div class="form-group">
+                        <label for="pickup-time-select">Select Pick-up Mode</label>
+                        <select id="pickup-time-select">
+                            <option value="asap" selected>As Soon As Possible (ASAP)</option>
+                            <option value="custom">Schedule Exact Time</option>
+                        </select>
+                    </div>
+                    
+                    <div id="custom-pickup-time-group" class="form-group" style="display: none; margin-top: 10px;">
+                        <label for="pickup-time">Desired Pick-up Time</label>
+                        <input type="time" id="pickup-time">
+                        <span id="pickup-time-warning" class="pickup-warning"></span>
+                    </div>
+                </div>
+
+                <div class="cart-summary">
+                    <div class="summary-row">
+                        <span>Max Brewing Time:</span>
+                        <span id="cart-brew-time" class="highlight-text">0 secs</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Total Items:</span>
+                        <span id="cart-total-qty">0</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span>Estimated Total:</span>
+                        <span id="cart-total-price" class="highlight-text">$0.00</span>
+                    </div>
+                </div>
+
+                <button id="place-pickup-order-btn" class="btn btn-primary place-order-btn">Schedule Pick-up</button>
+            </div>
+
+            <!-- Active Order Status (Countdown Timer) -->
+            <div id="cart-active-order-state" class="cart-active-order-state" style="display: none;">
+                <div class="success-header">
+                    <span class="success-icon">🎉</span>
+                    <h3>Order Scheduled!</h3>
+                    <p>Our baristas have scheduled your order with nanosecond precision.</p>
+                </div>
+                
+                <div class="order-countdown-box">
+                    <span class="countdown-label">Ready in</span>
+                    <span id="countdown-timer" class="countdown-timer">00:00</span>
+                    <div class="progress-bar-container">
+                        <div id="countdown-progress-bar" class="progress-bar"></div>
+                    </div>
+                    <p id="countdown-instruction" class="countdown-instruction">Your drinks are in queue.</p>
+                </div>
+
+                <div class="order-details-box">
+                    <h4>Pickup Summary</h4>
+                    <ul id="order-summary-items">
+                        <!-- Dynamic summary items -->
+                    </ul>
+                    <div class="order-summary-meta">
+                        <p><strong>Scheduled Pick-up:</strong> <span id="summary-pickup-time">ASAP</span></p>
+                    </div>
+                </div>
+
+                <button id="cancel-order-btn" class="btn btn-secondary cancel-order-btn">Cancel Order</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
